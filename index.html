@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NEWS PORTAL — Independent international journalism covering world affairs, politics, technology, business, sports, culture, and health.">
+  <meta name="author" content="NEWS PORTAL Editorial Board">
+  <meta name="keywords" content="international news, breaking news, world politics, business, technology, journalism">
+  <title>NEWS PORTAL — International News, Analysis &amp; Global Dispatch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==================== TOP INFORMATION BAR ==================== -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <span id="current-date" class="top-bar-date">Friday, December 4, 2026</span>
+        <span class="top-bar-edition">International Edition</span>
+      </div>
+      <div class="top-bar-right">
+        <div class="top-social" aria-label="Social media channels">
+          <a href="#footer-social" title="X / Twitter">X</a>
+          <a href="#footer-social" title="LinkedIn">LinkedIn</a>
+          <a href="#footer-social" title="YouTube">YouTube</a>
+        </div>
+        <button type="button" id="signin-btn" class="btn-signin">Sign In</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MAIN HEADER & NAVIGATION ==================== -->
+  <header class="site-header">
+    <div class="container">
+      <div class="masthead">
+        <div class="masthead-left">
+          <span class="masthead-tagline">Independent Global Reporting</span>
+        </div>
+
+        <a href="index.html" class="brand-logo" aria-label="NEWS PORTAL Home">
+          <span class="brand-monogram">NP</span>
+          <span class="brand-text">
+            <span class="brand-name">NEWS PORTAL</span>
+            <span class="brand-sub">International Dispatch</span>
+          </span>
+        </a>
+
+        <div class="masthead-right">
+          <form id="header-search-form" class="header-search" role="search">
+            <label for="header-search-input" class="sr-only">Search articles</label>
+            <input type="search" id="header-search-input" placeholder="Search headlines...">
+            <button type="submit" aria-label="Submit search">&#128269;</button>
+          </form>
+          <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-expanded="false" aria-controls="primary-nav">
+            Menu &#9776;
+          </button>
+        </div>
+      </div>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="news.html" class="nav-link">All News</a></li>
+          <li><a href="news.html?category=Politics" class="nav-link">Politics</a></li>
+          <li><a href="news.html?category=World" class="nav-link">World</a></li>
+          <li><a href="news.html?category=Technology" class="nav-link">Technology</a></li>
+          <li><a href="news.html?category=Business" class="nav-link">Business</a></li>
+          <li><a href="news.html?category=Sports" class="nav-link">Sports</a></li>
+          <li><a href="news.html?category=Entertainment" class="nav-link">Entertainment</a></li>
+          <li><a href="news.html?category=Health" class="nav-link">Health</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== BREAKING NEWS TICKER ==================== -->
+  <section class="breaking-bar" aria-label="Breaking News Ticker">
+    <div class="container breaking-inner">
+      <div class="breaking-label">
+        <span class="breaking-dot" aria-hidden="true"></span>
+        <span>Breaking News</span>
+      </div>
+      <div class="ticker-viewport">
+        <div id="breaking-ticker-track" class="ticker-track"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MAIN EDITORIAL CONTENT ==================== -->
+  <main>
+    <!-- D & F: Main Featured Story & Trending Stories -->
+    <section class="container" aria-label="Lead Story and Trending Headlines">
+      <div class="hero-grid">
+        <article id="featured-story-container" class="featured-story">
+          <!-- Populated dynamically by js/script.js -->
+        </article>
+
+        <aside class="trending-panel" aria-label="Trending Stories">
+          <div class="trending-header">
+            <h2>Trending Stories</h2>
+          </div>
+          <ol id="trending-list-container" class="trending-list">
+            <!-- Populated dynamically by js/script.js -->
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <!-- E: Latest News Grid -->
+    <section class="section-block" aria-label="Latest News">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Latest News</h2>
+          <a href="news.html" class="section-link">View All Stories &rarr;</a>
+        </div>
+        <div id="latest-news-grid" class="articles-grid">
+          <!-- Populated dynamically by js/script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- G: News Categories Directory -->
+    <section class="section-block section-block--tinted" aria-label="News Categories">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Explore by Desk</h2>
+          <a href="news.html" class="section-link">Browse Full Archive &rarr;</a>
+        </div>
+        <div id="category-strip-container" class="category-strip">
+          <!-- Populated dynamically by js/script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- H: Newsletter Subscription Section -->
+    <section class="section-block" aria-label="Newsletter Subscription">
+      <div class="container">
+        <div class="newsletter-box">
+          <div class="newsletter-copy">
+            <h2>Morning Global Briefing</h2>
+            <p>Receive our editors' curated summary of overnight diplomatic cables, market openings, and major policy developments—delivered weekdays at 06:00 GMT.</p>
+          </div>
+          <form id="newsletter-form" class="newsletter-form" novalidate>
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <input type="email" id="newsletter-email" placeholder="Enter your email address" required>
+            <button type="submit" class="btn-primary">Subscribe</button>
+            <div id="newsletter-feedback" class="form-feedback" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== PROFESSIONAL FOOTER ==================== -->
+  <footer class="site-footer" id="footer-social">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">NEWS PORTAL</div>
+          <p class="footer-desc">An independent international news organization committed to verified reporting, editorial neutrality, and public-interest journalism across seven global desks.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="news.html">Latest News</a></li>
+            <li><a href="about.html">About Us &amp; Standards</a></li>
+            <li><a href="contact.html">Contact the Newsroom</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Categories</h3>
+          <ul class="footer-links">
+            <li><a href="news.html?category=Politics">Politics</a></li>
+            <li><a href="news.html?category=World">World</a></li>
+            <li><a href="news.html?category=Technology">Technology</a></li>
+            <li><a href="news.html?category=Business">Business</a></li>
+            <li><a href="news.html?category=Sports">Sports</a></li>
+            <li><a href="news.html?category=Entertainment">Entertainment</a></li>
+            <li><a href="news.html?category=Health">Health</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Newsroom Contact</h3>
+          <ul class="footer-links">
+            <li><span>240 Fleet Street, Media Quarter</span></li>
+            <li><a href="mailto:editorial@newsportal-global.org">editorial@newsportal-global.org</a></li>
+            <li><a href="tel:+442079460192">+44 20 7946 0192</a></li>
+            <li><a href="contact.html">Submit a News Tip &rarr;</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== SIGN-IN VISUAL MODAL ==================== -->
+  <div id="signin-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="signin-modal-title">
+    <div class="modal-card">
+      <button type="button" id="close-signin-modal" class="modal-close" aria-label="Close modal">&times;</button>
+      <h2 id="signin-modal-title" style="font-family: var(--font-serif); color: var(--bg-navy); margin-bottom: 8px;">Subscriber Sign In</h2>
+      <p style="font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 18px;">Access saved briefings and regional edition preferences.</p>
+      <form id="signin-form">
+        <div class="form-group">
+          <label for="signin-email">Email Address</label>
+          <input type="email" id="signin-email" placeholder="reader@domain.com" required>
+        </div>
+        <div class="form-group">
+          <label for="signin-password">Password</label>
+          <input type="password" id="signin-password" placeholder="Enter password" required>
+        </div>
+        <button type="submit" class="btn-primary" style="width: 100%;">Sign In</button>
+        <div id="signin-feedback" class="form-feedback" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top">&uarr;</button>
+
+  <script src="js/news-data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
+

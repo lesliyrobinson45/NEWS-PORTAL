@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about NEWS PORTAL's mission, editorial standards, global bureaus, and multimedia journalism desk.">
+  <meta name="author" content="NEWS PORTAL Editorial Board">
+  <title>About Us &amp; Editorial Standards — NEWS PORTAL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==================== TOP INFORMATION BAR ==================== -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <span id="current-date" class="top-bar-date">Friday, December 4, 2026</span>
+        <span class="top-bar-edition">International Edition</span>
+      </div>
+      <div class="top-bar-right">
+        <div class="top-social" aria-label="Social media channels">
+          <a href="#footer-social">X</a>
+          <a href="#footer-social">LinkedIn</a>
+          <a href="#footer-social">YouTube</a>
+        </div>
+        <button type="button" id="signin-btn" class="btn-signin">Sign In</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MAIN HEADER & NAVIGATION ==================== -->
+  <header class="site-header">
+    <div class="container">
+      <div class="masthead">
+        <div class="masthead-left">
+          <span class="masthead-tagline">Independent Global Reporting</span>
+        </div>
+
+        <a href="index.html" class="brand-logo" aria-label="NEWS PORTAL Home">
+          <span class="brand-monogram">NP</span>
+          <span class="brand-text">
+            <span class="brand-name">NEWS PORTAL</span>
+            <span class="brand-sub">International Dispatch</span>
+          </span>
+        </a>
+
+        <div class="masthead-right">
+          <form id="header-search-form" class="header-search" role="search">
+            <label for="header-search-input" class="sr-only">Search articles</label>
+            <input type="search" id="header-search-input" placeholder="Search headlines...">
+            <button type="submit" aria-label="Submit search">&#128269;</button>
+          </form>
+          <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-expanded="false" aria-controls="primary-nav">
+            Menu &#9776;
+          </button>
+        </div>
+      </div>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="news.html" class="nav-link">All News</a></li>
+          <li><a href="news.html?category=Politics" class="nav-link">Politics</a></li>
+          <li><a href="news.html?category=World" class="nav-link">World</a></li>
+          <li><a href="news.html?category=Technology" class="nav-link">Technology</a></li>
+          <li><a href="news.html?category=Business" class="nav-link">Business</a></li>
+          <li><a href="news.html?category=Sports" class="nav-link">Sports</a></li>
+          <li><a href="news.html?category=Entertainment" class="nav-link">Entertainment</a></li>
+          <li><a href="news.html?category=Health" class="nav-link">Health</a></li>
+          <li><a href="about.html" class="nav-link active">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== BREAKING NEWS TICKER ==================== -->
+  <section class="breaking-bar" aria-label="Breaking News Ticker">
+    <div class="container breaking-inner">
+      <div class="breaking-label">
+        <span class="breaking-dot" aria-hidden="true"></span>
+        <span>Breaking News</span>
+      </div>
+      <div class="ticker-viewport">
+        <div id="breaking-ticker-track" class="ticker-track"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT PAGE BANNER ==================== -->
+  <section class="page-banner">
+    <div class="container">
+      <h1>About NEWS PORTAL</h1>
+      <p>Independent, verified international journalism built on rigorous editorial standards and public accountability.</p>
+    </div>
+  </section>
+
+  <main>
+    <!-- ==================== COMPANY INTRODUCTION & MISSION ==================== -->
+    <section class="section-block">
+      <div class="container about-intro-grid">
+        <div class="editorial-prose">
+          <h2>Our Mission &amp; Vision</h2>
+          <p>
+            Founded to serve readers seeking clarity in an increasingly complex world, <strong>NEWS PORTAL</strong> operates as an independent digital broadsheet. Our mission is to deliver <em>accurate, non-partisan reporting</em> grounded in primary documents and on-the-record interviews.
+          </p>
+          <h3>Editorial Independence</h3>
+          <p>
+            Every correspondent adheres to our <u>Public Trust Charter</u>. We separate <b>verified news reporting</b> from <i>opinion and analysis</i>, ensuring readers can evaluate facts without sensationalism. Whenever a factual error occurs, we issue a <mark>transparent public correction</mark> rather than silently altering history—replacing <del>unverified early wire estimates</del> with confirmed data.
+          </p>
+          <h4>Newsroom Accountability</h4>
+          <h5>Standards Review Board</h5>
+          <h6>Updated Quarterly &bull; <small>Edition Charter v4.2 (2026)</small></h6>
+        </div>
+
+        <div>
+          <img src="images/newsroom-about.jpg" alt="Journalists collaborating around an editorial desk inside the NEWS PORTAL international newsroom">
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== OUR JOURNALISM VALUES ==================== -->
+    <section class="section-block section-block--tinted">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Our Journalism Values</h2>
+        </div>
+        <div class="values-grid">
+          <div class="value-card">
+            <h3>Primary-Source Verification</h3>
+            <p>Every investigative claim requires corroboration from at least two independent primary sources or authenticated public records before publication.</p>
+          </div>
+          <div class="value-card">
+            <h3>Impartiality &amp; Context</h3>
+            <p>Our desks represent all substantive viewpoints fairly, providing historical and economic context rather than amplifying partisan rhetoric.</p>
+          </div>
+          <div class="value-card">
+            <h3>Transparent Corrections</h3>
+            <p>Accountability is central to credibility. All material updates to published dispatches are time-stamped and logged with an editor's note.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== COVERAGE STRUCTURE (NESTED UL, OL, DL) ==================== -->
+    <section class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Editorial Desks &amp; Verification Protocol</h2>
+        </div>
+
+        <div class="structured-lists-grid">
+          <!-- Nested Unordered List -->
+          <div class="list-box">
+            <h3>Coverage Categories</h3>
+            <ul>
+              <li>Global &amp; Civic Affairs
+                <ul>
+                  <li>Politics &amp; Legislation</li>
+                  <li>World Diplomacy &amp; Climate</li>
+                </ul>
+              </li>
+              <li>Markets &amp; Innovation
+                <ul>
+                  <li>Business &amp; Central Banking</li>
+                  <li>Technology &amp; Semiconductors</li>
+                </ul>
+              </li>
+              <li>Society &amp; Culture
+                <ul>
+                  <li>Health &amp; Clinical Research</li>
+                  <li>Sports &amp; International Athletics</li>
+                  <li>Entertainment &amp; Cinema</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Nested Ordered List -->
+          <div class="list-box">
+            <h3>Pre-Publication Protocol</h3>
+            <ol>
+              <li>Field Reporting &amp; Sourcing
+                <ol>
+                  <li>Primary interview notes archived</li>
+                  <li>Document authenticity verified</li>
+                </ol>
+              </li>
+              <li>Desk Editor Review
+                <ol>
+                  <li>Headline accuracy check</li>
+                  <li>Right-of-reply confirmation</li>
+                </ol>
+              </li>
+              <li>Legal &amp; Standards Sign-Off</li>
+            </ol>
+          </div>
+
+          <!-- Definition List -->
+          <div class="list-box">
+            <h3>Newsroom Glossary</h3>
+            <dl>
+              <dt>Dateline</dt>
+              <dd>City of origin confirming where the correspondent filed the primary report.</dd>
+              <dt>On the Record</dt>
+              <dd>Information attributable directly to a named, consenting source.</dd>
+              <dt>Lead Dispatch</dt>
+              <dd>The flagship front-page story selected by the Chief Editor for the current cycle.</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== MULTIMEDIA BROADCAST DESK (AUDIO, VIDEO, YOUTUBE IFRAME) ==================== -->
+    <section class="section-block section-block--tinted" aria-label="Multimedia Broadcast Desk">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Multimedia &amp; Broadcast Desk</h2>
+        </div>
+
+        <div class="media-desk-grid">
+          <!-- Local Audio Briefing -->
+          <div class="media-panel">
+            <h4>Daily Audio Wire Briefing</h4>
+            <p style="font-size: 0.9rem; color: var(--text-secondary);">Listen to our two-minute morning newsroom audio dispatch covering overnight diplomatic and market updates.</p>
+            <audio controls preload="metadata">
+              <source src="media/news-audio.mp3" type="audio/mpeg">
+              Your browser does not support the HTML5 audio element.
+            </audio>
+          </div>
+
+          <!-- Local Video Report -->
+          <div class="media-panel">
+            <h4>Field Dispatch Video Reel</h4>
+            <p style="font-size: 0.9rem; color: var(--text-secondary);">Archived studio and field footage from our international documentary unit.</p>
+            <video controls preload="metadata">
+              <source src="media/news-video.mp4" type="video/mp4">
+              Your browser does not support the HTML5 video element.
+            </video>
+          </div>
+        </div>
+
+        <!-- Embedded YouTube International Broadcast -->
+        <div class="media-panel" style="margin-top: 28px;">
+          <h4>Global Broadcast Partner Stream</h4>
+          <p style="font-size: 0.9rem; color: var(--text-secondary);">Watch international public-interest news briefings and live press conference coverage.</p>
+          <div class="iframe-wrap">
+            <iframe
+              src="https://www.youtube.com/embed/LuKwFajn37U"
+              title="International News Broadcast Briefing"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== GLOBAL BUREAUS TABLE ==================== -->
+    <section class="section-block" aria-label="Global Bureaus Directory">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Global Bureaus &amp; Filing Schedule</h2>
+        </div>
+
+        <div class="editorial-table-wrap">
+          <table class="editorial-table">
+            <thead>
+              <tr>
+                <th>Bureau Location</th>
+                <th>Primary Coverage Desk</th>
+                <th>Managing Editor</th>
+                <th>Daily Filing Window (GMT)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>London (Headquarters)</td>
+                <td>Politics, European Markets</td>
+                <td>Marcus Vance</td>
+                <td>06:00 &ndash; 22:00 GMT</td>
+              </tr>
+              <tr>
+                <td>Geneva</td>
+                <td>World Diplomacy, Climate &amp; Health</td>
+                <td>Elena Rostova</td>
+                <td>07:00 &ndash; 19:00 GMT</td>
+              </tr>
+              <tr>
+                <td>Singapore</td>
+                <td>Technology, Semiconductors &amp; Trade</td>
+                <td>Priya Nair</td>
+                <td>01:00 &ndash; 13:00 GMT</td>
+              </tr>
+              <tr>
+                <td>New York</td>
+                <td>Business, Global Finance &amp; Culture</td>
+                <td>Daniela Moretti</td>
+                <td>12:00 &ndash; 02:00 GMT</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== PROFESSIONAL FOOTER ==================== -->
+  <footer class="site-footer" id="footer-social">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">NEWS PORTAL</div>
+          <p class="footer-desc">An independent international news organization committed to verified reporting, editorial neutrality, and public-interest journalism across seven global desks.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="news.html">Latest News</a></li>
+            <li><a href="about.html">About Us &amp; Standards</a></li>
+            <li><a href="contact.html">Contact the Newsroom</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Categories</h3>
+          <ul class="footer-links">
+            <li><a href="news.html?category=Politics">Politics</a></li>
+            <li><a href="news.html?category=World">World</a></li>
+            <li><a href="news.html?category=Technology">Technology</a></li>
+            <li><a href="news.html?category=Business">Business</a></li>
+            <li><a href="news.html?category=Sports">Sports</a></li>
+            <li><a href="news.html?category=Entertainment">Entertainment</a></li>
+            <li><a href="news.html?category=Health">Health</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Newsroom Contact</h3>
+          <ul class="footer-links">
+            <li><span>240 Fleet Street, Media Quarter</span></li>
+            <li><a href="mailto:editorial@newsportal-global.org">editorial@newsportal-global.org</a></li>
+            <li><a href="tel:+442079460192">+44 20 7946 0192</a></li>
+            <li><a href="contact.html">Submit a News Tip &rarr;</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== SIGN-IN VISUAL MODAL ==================== -->
+  <div id="signin-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="signin-modal-title">
+    <div class="modal-card">
+      <button type="button" id="close-signin-modal" class="modal-close" aria-label="Close modal">&times;</button>
+      <h2 id="signin-modal-title" style="font-family: var(--font-serif); color: var(--bg-navy); margin-bottom: 8px;">Subscriber Sign In</h2>
+      <p style="font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 18px;">Access saved briefings and regional edition preferences.</p>
+      <form id="signin-form">
+        <div class="form-group">
+          <label for="signin-email">Email Address</label>
+          <input type="email" id="signin-email" placeholder="reader@domain.com" required>
+        </div>
+        <div class="form-group">
+          <label for="signin-password">Password</label>
+          <input type="password" id="signin-password" placeholder="Enter password" required>
+        </div>
+        <button type="submit" class="btn-primary" style="width: 100%;">Sign In</button>
+        <div id="signin-feedback" class="form-feedback" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top">&uarr;</button>
+
+  <script src="js/news-data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
+
